@@ -1,5 +1,9 @@
 # grid-struct-api-business-rules
 
+W tym repozytorium znajdują się definicje reguł walidacji dla API danych strukturalnych. 
+
+Specyfikacja API dla danych strukturalnych znajduje się w repozytorium [../grid-struct-api](https://github.com/Polskie-Sieci-Elektroenergetyczne/grid-struct-api)
+
 ## Table of contents
 
 ### Reguły biznesowe komunikatów

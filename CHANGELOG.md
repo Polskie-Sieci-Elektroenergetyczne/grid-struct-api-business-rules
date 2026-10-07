@@ -2,7 +2,6 @@
 
 W tym pliku znajdują się informacje o nowych, zmienionych lub poprawionych regułach walidacji dla API danych strukturalnych. 
 
-Specyfikacja API dla danych strukturalnych znajduje się w repozytorium [../grid-struct-api](../grid-struct-api)
 
 > Format logu zmian zgodnie z [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
