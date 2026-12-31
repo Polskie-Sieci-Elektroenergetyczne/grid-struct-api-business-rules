@@ -28,7 +28,7 @@ Specyfikacja API dla danych strukturalnych znajduje się w repozytorium [../grid
 | [Zgłoszenie danych rejestracyjnych Linii elektroenergetycznej](doc/Regu%C5%82y%20biznesowe%20komunikatu%20Zg%C5%82oszenie%20danych%20rejestracyjnych%20Linii%20elektroenergetycznej.md) | ZDRLE |
 | [Zgłoszenie danych rejestracyjnych Linii wyprowadzenia mocy](doc/Regu%C5%82y%20biznesowe%20komunikatu%20Zg%C5%82oszenie%20danych%20rejestracyjnych%20Linii%20wyprowadzenia%20mocy.md) | ZDRLWM |
 | [Zgłoszenie danych rejestracyjnych Pola z jego wyposażeniem](doc/Regu%C5%82y%20biznesowe%20komunikatu%20Zg%C5%82oszenie%20danych%20rejestracyjnych%20Pola%20z%20jego%20wyposa%C5%BCeniem.md) | ZDRPzW |
-| [Zgłoszenie danych rejestracyjnych Rozdzielni](doc/Regu%C5%82y%20biznesowe%20komunikatu%20Zg%C5%82oszenie%20danych%20rejestracyjnych%20Rozdzielni.md) | ZRDR |
+| [Zgłoszenie danych rejestracyjnych Rozdzielni](doc/Regu%C5%82y%20biznesowe%20komunikatu%20Zg%C5%82oszenie%20danych%20rejestracyjnych%20Rozdzielni.md) | ZDRR |
 | [Zgłoszenie danych rejestracyjnych Sprzęgła](doc/Regu%C5%82y%20biznesowe%20komunikatu%20Zg%C5%82oszenie%20danych%20rejestracyjnych%20Sprz%C4%99g%C5%82a.md) | ZDRSP |
 | [Zgłoszenie danych rejestracyjnych Stacji](doc/Regu%C5%82y%20biznesowe%20komunikatu%20Zg%C5%82oszenie%20danych%20rejestracyjnych%20Stacji.md) | ZDRSE |
 | [Zgłoszenie danych rejestracyjnych Szyny](doc/Regu%C5%82y%20biznesowe%20komunikatu%20Zg%C5%82oszenie%20danych%20rejestracyjnych%20Szyny.md) | ZDRSZ |
